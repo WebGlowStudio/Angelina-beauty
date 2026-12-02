@@ -39,7 +39,7 @@ nav .btn{padding:10px 20px;font-size:14.5px}
 /* hero */
 .hero{position:relative;background:radial-gradient(900px 600px at 80% 20%,#4a2060 0,transparent 60%),radial-gradient(700px 500px at 0% 100%,#3b1a4d 0,transparent 60%),var(--deep);color:#fff;overflow:hidden;padding:150px 0 90px}
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;position:relative;z-index:2}
-.kick{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}.kick::before{content:"";width:34px;height:1px;background:var(--gold)}
+.kick{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
 h1{font:500 clamp(48px,8.2vw,112px)/.96 var(--serif);letter-spacing:-.02em;margin:18px 0 22px}
 h1 em{font-style:italic;font-weight:500;background:linear-gradient(100deg,#C9A45C,#F6E7BC 40%,#C9A45C 70%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
 @keyframes shine{to{background-position:200% center}}
@@ -49,11 +49,11 @@ h1 em{font-style:italic;font-weight:500;background:linear-gradient(100deg,#C9A45
 .arch .fr{position:absolute;inset:0;border-radius:999px 999px 28px 28px;overflow:hidden;box-shadow:0 40px 80px -30px #000}
 .arch .fr img{width:100%;height:112%;object-fit:cover;will-change:transform}
 .arch::before{content:"";position:absolute;inset:-14px -14px 14px 14px;border:1.5px solid var(--gold);border-radius:999px 999px 28px 28px;opacity:.7}
-.chip-f{position:absolute;display:flex;gap:10px;align-items:center;padding:12px 16px;border-radius:18px;background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.3);font-size:14px;font-weight:500;color:#fff;animation:fl 6s ease-in-out infinite}
+.chip-f{position:absolute;display:flex;gap:10px;align-items:center;padding:12px 16px;border-radius:18px;background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.3);font-size:14px;font-weight:500;color:#fff;}
 .chip-f svg{width:22px;height:22px;color:var(--gold)}
 .c1{left:-26px;top:14%}.c2{right:-20px;bottom:18%;animation-delay:-3s}
 @keyframes fl{50%{transform:translateY(-10px)}}
-.seal{position:absolute;right:-30px;top:-34px;width:112px;height:112px;animation:rot 18s linear infinite}
+.seal{position:absolute;right:-30px;top:-34px;width:112px;height:112px}
 .seal text{font:600 11.4px var(--sans);letter-spacing:.2em;fill:var(--gold2);text-transform:uppercase}
 .seal .m{animation:none}
 @keyframes rot{to{transform:rotate(360deg)}}
@@ -62,9 +62,8 @@ h1 em{font-style:italic;font-weight:500;background:linear-gradient(100deg,#C9A45
 @media(max-width:860px){.hero{padding:120px 0 70px}.hero .wrap{grid-template-columns:1fr;gap:56px}.arch{width:min(320px,82%)}.c1{left:-12px}.c2{right:-10px}.seal{right:-12px;width:92px;height:92px}}
 /* marquee */
 .mq{background:var(--gold);color:var(--deep);overflow:hidden;padding:14px 0;transform:rotate(-1.2deg);margin:-26px -10px 0;position:relative;z-index:3;box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
-.mq div{display:flex;width:max-content;animation:mq 28s linear infinite}
+.mq div{display:flex;flex-wrap:wrap;justify-content:center;row-gap:4px;width:auto}
 .mq span{font:italic 500 26px var(--serif);padding:0 22px;white-space:nowrap}.mq span::after{content:"✦";margin-left:44px;font-style:normal;font-size:16px;vertical-align:middle}
-@keyframes mq{to{transform:translateX(-50%)}}
 main{overflow-x:clip}
 section{padding:clamp(70px,10vw,130px) 0}
 .sk{font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--main2);font-weight:600}
@@ -149,7 +148,7 @@ footer{padding:34px 0 40px;text-align:center;color:var(--muted);font-size:13.5px
   </div>
  </div>
 </section>
-<div class="mq" aria-hidden="true"><div><span>Izlivanje noktiju</span><span>Gel lak</span><span>Trepavice</span><span>Šminka</span><span>Depilacija</span><span>Edukacija</span><span>Izlivanje noktiju</span><span>Gel lak</span><span>Trepavice</span><span>Šminka</span><span>Depilacija</span><span>Edukacija</span></div></div>
+<div class="mq" aria-hidden="true"><div><span>Izlivanje noktiju</span><span>Gel lak</span><span>Trepavice</span><span>Šminka</span><span>Depilacija</span><span>Edukacija</span></div></div>
 
 <section id="usluge"><div class="wrap">
  <div class="rv"><span class="sk">Usluge</span><h2>Sve za tvoj <em>lep dan</em></h2><p class="sl">Izaberi šta ti treba, a detalje dogovaramo kad se javiš.</p></div>
