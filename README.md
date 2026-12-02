@@ -2,7 +2,7 @@
 
 Predlog sajta, jedna strana, bez backend-a. Zakazivanje je samo demo: ništa se ne šalje i ne čuva.
 
-Placeholderi za zamenu pre pravog sajta: Instagram link, telefon (`tel:` link u traci i u kontaktu), mejl, lokacija.
+Telefon, mejl i lokacija su izmišljeni podaci za ovaj demo / primer. Instagram dugme vodi na opšti Instagram, ne na pravi profil.
 Boje i fontovi su primer, konačne bira klijent.
 
 ## Zasluge za fotografije
